@@ -26,3 +26,6 @@ int main() { //agregasi
     delete varAnak3;
 
     system("pause");
+
+    return 0;
+}
